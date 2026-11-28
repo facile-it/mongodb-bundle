@@ -54,8 +54,11 @@ jobs:
             mongo-ext: 2.0
             mongo-img: 7.0
           - php: 8.5
-            mongo-ext: 2.0
+            mongo-ext: 2.2
             mongo-img: 7.0
+          - php: 8.6
+            mongo-ext: 2.5
+            mongo-img: 8.0
 
     steps:
       - name: Checkout
